@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1709329006, guid: 1c2f91033668976f9b5f402a9b215881, type: 3}
+  m_Name: UnityGLTFSettings
+  m_EditorClassIdentifier:
+  packageVersion: 2.19.1
+  ImportPlugins:
+  - {fileID: 11400000, guid: 8842d5f50d2d69143b87f66bb18ef335, type: 2}
+  - {fileID: 11400000, guid: 28864bad1e713e9488e9a1011dee1a19, type: 2}
+  - {fileID: 11400000, guid: fdd016463505eff44a9167b8ebe71133, type: 2}
+  - {fileID: 11400000, guid: 4c861f8ecfb67e941a162d83cb74d8e3, type: 2}
+  - {fileID: 11400000, guid: 7cfca5a72a6fde1489252f805184dbda, type: 2}
+  - {fileID: 11400000, guid: d7245823c55ed5345ab8b2c814089249, type: 2}
+  - {fileID: 11400000, guid: a49607f3f7d5ff940a74337ab516ea96, type: 2}
+  - {fileID: 11400000, guid: cbe483ab09dd02f4c828e2cfa8456d84, type: 2}
+  - {fileID: 11400000, guid: 74768bffa915cb14494b96f804d730c2, type: 2}
+  - {fileID: 11400000, guid: 54abdb1169bffd2409671093fa02fcc3, type: 2}
+  - {fileID: 11400000, guid: 54720ece06d8021488cb161fa3f601f8, type: 2}
+  - {fileID: 11400000, guid: a9c82d2326ef5d94e8b9b819fbd6398b, type: 2}
+  - {fileID: 11400000, guid: 838862d2ca7d8794ab4bbb46f7f3b227, type: 2}
+  - {fileID: 11400000, guid: f8d55ee5c785cfc4b912273f0b6ea5a7, type: 2}
+  ExportPlugins:
+  - {fileID: 11400000, guid: 41e64e5805200cb4ebb7df4de01dc86b, type: 2}
+  - {fileID: 11400000, guid: 9181a966d20b32241a2184e41c3320db, type: 2}
+  - {fileID: 11400000, guid: a4836bc330709d74f8f6bf7c6fad993c, type: 2}
+  - {fileID: 11400000, guid: c51489df221663c4fbfa0b666f04bc14, type: 2}
+  - {fileID: 11400000, guid: ca98f8c42de354e46904161a457056f6, type: 2}
+  - {fileID: 11400000, guid: df48fecc9715ef54c83cd35c32c3085d, type: 2}
+  - {fileID: 11400000, guid: d88e6fb92c1316e4c85aae10c8d3338c, type: 2}
+  - {fileID: 11400000, guid: ae0cc04748b4ad94e859890e923d3a81, type: 2}
+  - {fileID: 11400000, guid: 23d38623b5f172243b3ca0382ebc1864, type: 2}
+  - {fileID: 11400000, guid: f55c5f247dbe5364bad77d7acb524839, type: 2}
+  - {fileID: 11400000, guid: 7852a0c88748810468fcdbdfced8d031, type: 2}
+  - {fileID: 11400000, guid: 5cd224e8e73695b4ea2adfce128b21f9, type: 2}
+  - {fileID: 11400000, guid: 95db4774bbb3d974e983d51045bb5058, type: 2}
+  - {fileID: 11400000, guid: 2369687545faf644a9c9c3a54c28bc10, type: 2}
+  exportNames: 1
+  exportFullPath: 0
+  useMainCameraVisibility: 1
+  exportDisabledGameObjects: 0
+  tryExportTexturesFromDisk: 0
+  useTextureFileTypeHeuristic: 1
+  defaultJpegQuality: 90
+  exportAnimations: 1
+  bakeAnimationSpeed: 1
+  uniqueAnimationNames: 0
+  bakeSkinnedMeshes: 0
+  blendShapeExportProperties: -1
+  blendShapeExportSparseAccessors: 1
+  exportVertexColors: 1
+  UseCaching: 1

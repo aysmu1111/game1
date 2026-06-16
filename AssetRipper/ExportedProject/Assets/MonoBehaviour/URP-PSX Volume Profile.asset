@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 250344640, guid: 57c9a3e5193e26c4b968cc86e528416d, type: 3}
+  m_Name: URP-PSX Volume Profile
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: cdfd9ce5d4e945c4da0a96360fb472a2, type: 2}
+  - {fileID: 11400000, guid: 82b1d058606ea3d4782ff720daf6a58c, type: 2}
+  - {fileID: 11400000, guid: c0f38ee222a6a5e48aa0c6073cca6032, type: 2}
+  - {fileID: 11400000, guid: 5a349371e71bb2f46be6ffb9a1837ff6, type: 2}
+  - {fileID: 11400000, guid: e74c137987001c04bb0cce680482e815, type: 2}
+  - {fileID: 11400000, guid: 47ab1fca9f9f356408bb9f74b3e6f6ae, type: 2}
+  - {fileID: 11400000, guid: dadf6347e5fd4c8419edfafceb517f31, type: 2}
+  - {fileID: 11400000, guid: 0b2a8c54917b62442a2185f91c76e80e, type: 2}
+  - {fileID: 11400000, guid: eb6c0f2ccd13a6241aad8c00d3b94996, type: 2}
+  - {fileID: 11400000, guid: dc2f3a5402b86aa47a846114f7218b58, type: 2}
+  - {fileID: 11400000, guid: ca7809f7a30db944e9600512b819544d, type: 2}
+  - {fileID: 11400000, guid: 52c9a5e256204b84eb4d9d7003d145ea, type: 2}
+  - {fileID: 11400000, guid: 298e5ffb3c9901c4bb6fa54b3f5c745d, type: 2}
+  - {fileID: 11400000, guid: 7a8f4d21eaf0a0f419e340ec519b8455, type: 2}
+  - {fileID: 11400000, guid: 339a60793effe5a49bc859a1726d74fa, type: 2}
+  - {fileID: 11400000, guid: 1cfc737819d13614eb9978137d5e28b0, type: 2}
+  - {fileID: 11400000, guid: 1378e7b01a64d024da6eb561d3424fd3, type: 2}
+  - {fileID: 11400000, guid: a6026dafb42b5f44a8734ab455011b67, type: 2}
+  - {fileID: 11400000, guid: 6ec828a0a6bc96e40916896ec5575383, type: 2}
+  - {fileID: 11400000, guid: b67b5c365d486764e8a3be10737a78fd, type: 2}
+  - {fileID: 11400000, guid: de83577f2dbfc9e4fbeb2b2f723f2dc2, type: 2}
+  - {fileID: 11400000, guid: dc25be5444904cb408c00d9d040c898b, type: 2}
+  - {fileID: 11400000, guid: 40a70aadccbd9704dab63772e000b540, type: 2}
